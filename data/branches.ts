@@ -124,6 +124,7 @@ export const branches: Branch[] = [
     hours: "12:00 - 20:00",
     mapsUrl: "https://maps.app.goo.gl/egjq1XPq9nDjBmgr8",
     city: "Hà Nội",
+    unpublishAt: "2026-12-28",
   },
   {
     id: 7,
